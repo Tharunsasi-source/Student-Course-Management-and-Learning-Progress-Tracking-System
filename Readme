@@ -1,0 +1,45 @@
+# Student Course Management and Learning Progress Tracking System
+
+## 1. Project Overview
+The Student Course Management and Learning Progress Tracking System is a web-based application designed to help students manage their courses, access learning materials and monitor their academic progress. It also allows administrators to manage courses and student information efficiently.
+
+## 2. Problem Statement
+Students often face difficulties managing multiple courses, accessing learning resources and tracking their learning progress. Administrators may also find it challenging to manage student records and course details manually.
+
+This project aims to provide a centralized platform to simplify course management and improve the learning experience.
+
+## 3. Project Objectives
+- Provide student registration and login.
+- Allow students to manage their profiles.
+- Enable students to view and enroll in courses.
+- Provide access to learning materials.
+- Track course completion and learning progress.
+- Allow administrators to manage courses and students.
+- Display learning progress through a dashboard.
+
+## 4. Main Features
+- **User Authentication:** Secure student and admin login.
+- **Profile Management:** Manage student information.
+- **Course Management:** Add, update and delete courses.
+- **Course Enrollment:** Allow students to enroll in courses.
+- **Learning Materials:** Provide course-related resources.
+- **Progress Tracking:** Monitor course completion percentage.
+- **Student Dashboard:** Display enrolled courses and learning progress.
+- **Admin Dashboard:** Manage students and courses.
+
+## 5. Technology Stack
+| Technology | Purpose |
+|---|---|
+| HTML | Web page structure |
+| CSS | Web page styling |
+| JavaScript | Frontend interactivity |
+| Java | Backend development |
+| MySQL | Database management |
+| Git | Version control |
+| GitHub | Project repository |
+
+## 6. Expected Outcome
+The system will provide a centralized platform for students to manage courses and monitor learning progress. It will reduce manual work and help administrators manage student and course information efficiently.
+
+## 7. Project Status
+Currently in the planning and documentation phase (Week 1).
